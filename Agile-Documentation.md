@@ -4,11 +4,10 @@ This page contains the agile documentation for the user registration and login f
 
 # Initiative: User Authentication System
 
-* **Objective**: Enable a secure and scalable authentication system for user registration and login. This system will ensure that users can register, verify their identity, and log in securely while adhering to best practices for data validation and security.
+* **Objective**: As a new user I want to create an account, log in, reset my passwords, and manage my profile securely.
 
 ## Epic 1: User Registration
-### User Stories for Registration
-#### 1. Story 1: Register a New User
+#### 1. Story 1.1: Register a New User
 * **Description**: As a new user, I want to be able to register for an account by providing the necessary information, so that I can gain access to the platform. 
 
 
@@ -31,7 +30,7 @@ This page contains the agile documentation for the user registration and login f
 
 ***
 
-#### 2. Story 2: Verify Email After Registration
+#### 2. Story 1.2: Verify Email After Registration
 * **Description**: As a user, I want to verify my email address to activate my account after registration.
 
 **Acceptance Criteria:**
@@ -48,8 +47,7 @@ This page contains the agile documentation for the user registration and login f
 * Unit tests for expired token handling, token validation, and successful account activation.
 
 ## Epic 2: User Login
-### User Stories for Login
-#### 1. Story 1: User Login
+#### 1. Story 2.1: User Login
 * **Description**: As a registered user, I want to log in using my email and password, so I can access my account securely.
 
 **Acceptance Criteria:**
@@ -65,7 +63,7 @@ This page contains the agile documentation for the user registration and login f
 * Unit tests for successful and failed logins, session creation, and lockout.
 
 ***
-#### 2. Story 2: Password Reset
+#### 2. Story 2.2: Password Reset
 * **Description**: As a user, I want to reset my password in case I forget it, so I can regain access to my account.
 
 **Acceptance Criteria:**
@@ -79,6 +77,24 @@ This page contains the agile documentation for the user registration and login f
 * Password reset form validates the new password.
 * Proper error handling with HTTP status codes (200 for success, 400 for invalid requests).
 * Unit tests cover password reset request, token validation, and new password submission.
+
+## Epic 3: Profile Management
+#### 1. Story 3.1: Update Profile Information
+* **Description**: As a logged-in user, I want to update my profile information (e.g., name, profile picture, contact details), so my account details remain current.
+
+**Acceptance Criteria:**
+* Users can update their profile information, including name, profile picture, and other personal details.
+* Error handling: Form validation displays errors for invalid input (e.g., invalid file type for profile picture).
+* Success message is displayed after profile updates are saved.
+
+**Technical Acceptance Criteria:**
+* File upload validation (e.g., image size and format for profile picture).
+* Database operations for updating user information.
+* Unit tests covering form validation, file uploads, and database updates.
+
+
+
+
 
 
 
