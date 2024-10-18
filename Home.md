@@ -10,7 +10,7 @@ This wiki serves as the official documentation for the DevOps Survival Guide, po
 ***
 
 # 1.0 Initiative: DevOps Survival Guide Documentation + Acceptance Criteria
-**Initiative**: As a student new to DevOps, I want to access a beginner’s guidethat covers essential topics like Docker, containerization, virtualization, and scaling strategies, so that I can build foundational knowledge in DevOps concepts.
+**Initiative**: As a student new to DevOps, I want to access a beginner’s guide that covers essential topics like Docker, containerization, virtualization, and scaling strategies, so that I can build foundational knowledge in DevOps concepts.
 
 ## 1.1 Epic 1: Docker Learning Resource + Acceptance Criteria
 ### 1.1.1 Story 1 + Acceptance Criteria:
